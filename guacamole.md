@@ -1,3 +1,6 @@
 # Guacamole
 ## Ingredients
-## Instrutions
+* avocado
+* lemon
+* salt
+## Instructions
